@@ -38,3 +38,5 @@ exclude:
   - .DS_Store
   - README.md
   - "**/.DS_Store"
+
+  - scripts

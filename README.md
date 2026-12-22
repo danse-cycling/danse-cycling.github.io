@@ -14,3 +14,9 @@
 | 기어 속도 계산기 | 기어 조합과 케이던스별 속도 계산 | [/utility/gear-speed-calculator.html](https://danse-cycling.github.io/utility/gear-speed-calculator.html) |
 | Climb CAT 그래프 | 거리와 경사도로 보는 업힐 등급 | [/utility/hill_climb_category/](https://danse-cycling.github.io/utility/hill_climb_category/) |
 | 단세 라이드 인포그래픽 | 라이드 기록 통계 (2023-07-04 ~ 2025-12-14) | [/utility/infographic_danse_ride.html](https://danse-cycling.github.io/utility/infographic_danse_ride.html) |
+
+## 사이클링 뉴스
+
+매일 뉴스: [/news/](https://danse-cycling.github.io/news/)
+
+원본 브리핑과 이미지는 로컬 뉴스 폴더에서 관리하고, `python3 scripts/publish_cycling_news.py`로 공개용 `news/`에 반영합니다. 날짜별 기사와 이미지 출처 문서의 링크는 Jekyll의 `.html` 주소로 변환됩니다. 수집 상태·관심 브랜드 설정·디스코드 파일은 공개하지 않습니다. 뉴스 목록은 홈의 라이드·투어 목록과 별도로 유지됩니다.
