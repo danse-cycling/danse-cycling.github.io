@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:cherry-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:제4회 (주)원바이오젠 봉은지 초청 벚꽃 친선라이딩
+URL:https://danse-cycling.github.io/cycling-events/cherry/
+END:VEVENT
+END:VCALENDAR

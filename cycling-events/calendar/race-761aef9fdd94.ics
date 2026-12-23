@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:race-761aef9fdd94-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270412
+SUMMARY:2027 아이런 삼일절 그란폰도 자전거 부문
+URL:https://danse-cycling.github.io/cycling-events/race-761aef9fdd94/
+END:VEVENT
+END:VCALENDAR

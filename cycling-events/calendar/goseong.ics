@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:goseong-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:2027 WINSPACE 공룡나라 그란폰도
+URL:https://danse-cycling.github.io/cycling-events/goseong/
+END:VEVENT
+END:VCALENDAR

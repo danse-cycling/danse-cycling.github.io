@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:scott-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:2027 스캇 백두대간챌린지
+URL:https://danse-cycling.github.io/cycling-events/scott/
+END:VEVENT
+END:VCALENDAR

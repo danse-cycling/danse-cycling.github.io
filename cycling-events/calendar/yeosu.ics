@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:yeosu-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:제13회 여수시장배 여자만 메디오폰도
+URL:https://danse-cycling.github.io/cycling-events/yeosu/
+END:VEVENT
+END:VCALENDAR

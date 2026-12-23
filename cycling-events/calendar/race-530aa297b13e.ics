@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cycling Events//KO
+BEGIN:VEVENT
+UID:race-530aa297b13e-2027@danse-cycling.github.io
+DTSTAMP:20261222T221023Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:2027 대전바이크 패스티벌 제6회 전국 타임트라이얼 챔피언십
+URL:https://danse-cycling.github.io/cycling-events/race-530aa297b13e/
+END:VEVENT
+END:VCALENDAR
