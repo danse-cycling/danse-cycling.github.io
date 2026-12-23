@@ -14,8 +14,4 @@ ITA는 대회 전인 7월 1일 공식 자료에서도 선수별 정보와 위험
 
 이번 인터뷰는 야간 검사를 정례화한다는 발표가 아니라, 검사 효과와 선수 회복 사이의 논쟁에 대한 ITA의 설명이다. ITA는 두 선수를 선정한 개별 근거를 공개하지 않았으며, 검사를 받았다는 사실 자체가 도핑 위반이 확인됐다는 뜻은 아니다.
 
-![요나스 빙에고르의 2023년 자료사진 — 야간 검사 현장 사진 아님](261223_images/vingegaard_portrait_2023.jpg)
-
-사진: René Hourdry / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jonas_Vingegaard_-_Vainqueur_du_Tour_de_France_2023.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 2023년 8월 5일 촬영된 자료사진으로, 이번 인터뷰나 도핑 검사 현장 사진이 아니다. Cyclisme Passion이 게재한 축소본을 사용했으며 추가 편집하지 않았다. [사진 정보](261223_images/README.html)
-
 출처: [Domestique — ITA 검사 책임자 올리비에 바뉠스 인터뷰, 2026년 12월 23일](https://www.domestiquecycling.com/en/news/it-has-to-remain-exceptional-the-thinking-behind-nighttime-testing-at-the-tour-de-france/) · [ITA — 2026년 투르 검사 계획, 7월 1일](https://ita.sport/news/ita-to-deliver-sixth-consecutive-tour-de-france-anti-doping-program-on-behalf-of-the-uci/) · [Velo — 야간 검사 전략 별도 취재, 7월 21일](https://velo.outsideonline.com/road/road-racing/tour-de-france/ita-overnight-anti-doping-controls-tour-de-france/)

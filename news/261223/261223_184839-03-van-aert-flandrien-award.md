@@ -10,8 +10,4 @@ briefing_date: "2026-12-23"
 
 판아르트는 올해 파리–루베에서 우승했다. 앞서 다른 시상인 크리스탈렌 피츠와 벨기에 올해의 스포츠선수에서는 에베네풀이 수상했지만, 프로 펠로톤이 투표하는 플랑드리앵에서는 결과가 달랐다. 같은 시즌의 활약이라도 상의 성격과 투표 주체에 따라 평가가 갈렸다는 점이 눈길을 끈다.
 
-![2022년 파리–루베 팀 프레젠테이션의 판아르트 — 자료사진](261223_images/wout_paris_roubaix_2022.jpg)
-
-사진: Clémence LN / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WVA_Paris-Roubaix_2022.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). 2022년 4월 16일 콩피에뉴 팀 프레젠테이션 자료사진으로, 2026년 수상 현장이 아니다. Cyclisme Passion이 게재한 축소본을 사용했으며 추가 편집하지 않았다. [사진 정보](261223_images/README.html)
-
 출처: [Domestique — Het Nieuwsblad 시상 보도, 2026년 12월 23일](https://www.domestiquecycling.com/en/news/wout-van-aert-ends-remco-evenepoels-winning-streak-at-belgian-cycling-awards/) · [TodayCycling — Sporza를 인용한 수상·득점 보도, 12월 23일](https://todaycycling.com/wout-van-aert-flandrien-2026/)
