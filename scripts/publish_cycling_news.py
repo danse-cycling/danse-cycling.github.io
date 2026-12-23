@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish article pages from local cycling briefings."""
+"""Publish standalone cycling articles and preserve the legacy briefing archive."""
 import argparse
 from collections import defaultdict
 from html import escape
@@ -12,6 +12,7 @@ from urllib.parse import unquote, urlsplit
 REPO = Path(__file__).resolve().parents[1]
 LINK = re.compile(r'(!?)\[([^\]]*)\]\(([^)]+)\)')
 BRIEFING = re.compile(r'\d{6}(?:_(?:industry|interest))?\.md')
+STANDALONE_ARTICLE = re.compile(r'\d{6}_[a-z0-9][a-z0-9-]*\.md')
 ARTICLE_PAGE = re.compile(r'\d{6}(?:_(?:industry|interest))?-\d{2,}\.md')
 SECTION = re.compile(r'^(?P<heading>#{2,3}) (?P<title>.+)$|^---[ \t]*$', re.M)
 NUMBER = re.compile(r'^\d+[.)]\s+')
@@ -106,6 +107,13 @@ def render_index(by_date):
     for day, reports in sorted(by_date.items(), reverse=True):
         date = date_string(day)
         row_id = f' id="news-{day}"'
+        # New article files come first, newest collection batch first. Stable
+        # sorting preserves the numbered editorial order within each batch.
+        def collection_order(item):
+            path = item[0]
+            standalone = bool(STANDALONE_ARTICLE.fullmatch(path.name)) and not BRIEFING.fullmatch(path.name)
+            return standalone, path.stem.split('-', 1)[0] if standalone else ''
+        reports = sorted(reports, key=collection_order, reverse=True)
         for _, articles in reports:
             for path, (title, _) in articles.items():
                 lines.append(
@@ -179,6 +187,17 @@ def publish(source, dest):
         content = LINK.sub(convert, content)
         content = '\n'.join(line.rstrip() for line in content.splitlines()).rstrip() + '\n'
         title = next((line[2:] for line in content.splitlines() if line.startswith('# ')), src.stem)
+        standalone = (len(rel.parts) == 2
+                      and rel.name.startswith(rel.parent.name + '_')
+                      and STANDALONE_ARTICLE.fullmatch(rel.name)
+                      and not BRIEFING.fullmatch(rel.name))
+        if standalone:
+            # The news layout renders the headline and date for article pages.
+            body = re.sub(r'\A# [^\n]+\n*', '', content, count=1)
+            page = metadata(title, briefing_date=date_string(rel.parent.name)) + body
+            pages[rel] = page
+            by_date[rel.parent.name].append((rel, {rel: (title, page)}))
+            continue
         if len(rel.parts) == 2 and rel.stem.split('_', 1)[0] == rel.parent.name and BRIEFING.fullmatch(rel.name):
             content, articles = split_briefing(rel, content, public_paths)
             by_date[rel.parent.name].append((rel, articles))
