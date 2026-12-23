@@ -7,41 +7,11 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 7일"
 
 > 한국 시간 11월 6일 밤~7일 오전 7시 기준. 자동 실행 알림은 오전 7시 15분에 도착했다. 최신 `주요 관심 브랜드.md`의 9개 브랜드와 기존 리포트를 확인했다. 게시 시각을 검증할 수 없는 항목은 전날 날짜의 보도를 포함하되 야간 게재 여부를 확정하지 않았다. 기준 시각 이후임이 확인되는 자료는 채택하지 않았다.
 
-## 1. Canyon·ABUS 후원팀 — Movistar, Rune Herregodts와 3년 계약
+## [1. Canyon·ABUS 후원팀 — Movistar, Rune Herregodts와 3년 계약](261107_interest-01.html)
 
-Movistar가 벨기에 로드 챔피언 Rune Herregodts를 UAE Team Emirates-XRG에서 영입한다고 발표했다는 보도다. 28세인 Herregodts는 2027년부터 3시즌 동안 팀에 합류하며, 클래식과 도주 상황에서의 기여를 기대받고 있다.
+## [2. Cervélo 후원팀 — Elliot Rowe의 Visma 월드팀 승격 보도, 공식 확인 보류](261107_interest-02.html)
 
-Movistar 공식 장비 페이지에서 Canyon 자전거와 ABUS 헬멧을 확인해 두 관심 브랜드의 후원팀 소식으로 분류했다. 이는 선수 영입이며 브랜드 후원계약이 새로 체결됐다는 소식은 아니다.
-
-- **관련 브랜드:** Canyon, ABUS
-- **보도일:** Cyclingnews 2026-11-06. 본문에는 날짜만 표시돼 정확한 게시·갱신 시각은 확인하지 못했다.
-- **사건·적용 시점:** 팀의 영입 발표를 인용한 보도. 계약 적용은 2027~2029년이며 정확한 계약 서명일은 미확인.
-- **구분:** 전문 매체가 팀 발표를 인용한 확정 영입 보도. 팀 공식 뉴스 목록은 접근한 페이지가 과거 자료여서 해당 발표 원문을 직접 확보하지 못했다.
-- **원문:** [Cyclingnews — Belgian champion leaves UAE Team Emirates-XRG for three-year deal with Movistar](https://www.cyclingnews.com/pro-cycling/transfers/belgian-champion-leaves-uae-team-emirates-xrg-for-three-year-deal-with-movistar/)
-- **교차 확인:** [Europa Press, 11월 6일자 보도](https://www.europapress.es/deportes/ciclismo-00396/noticia-movistar-team-ficha-potencia-belga-rune-herregodts-20261106211359.html)
-- **후원 관계:** [Movistar 공식 장비·파트너 페이지](https://movistarteam.com/en/partners)
-
-## 2. Cervélo 후원팀 — Elliot Rowe의 Visma 월드팀 승격 보도, 공식 확인 보류
-
-WielerFlits가 복수 관계자를 인용해 Elliot Rowe가 2027년 Visma | Lease a Bike 월드팀으로 승격하며 선수단 마지막 자리를 채울 것이라고 보도했다. 20세 영국 선수로 현재 팀의 육성팀 소속이다.
-
-**팀 공식 확정 발표와 구분해야 한다.** 이번 검색에서는 승격을 확정하는 팀 공식 발표를 확보하지 못했다. 다른 매체의 후속 기사도 원출처가 WielerFlits인 경우가 많아 독립적인 여러 확인으로 계산하지 않았다. 관련 보도에 등장하는 다른 선수의 이적 가능성·후원사 교체 전망은 이번 뉴스로 확대하지 않았다.
-
-- **관련 브랜드:** Cervélo / 후원팀 Visma | Lease a Bike
-- **보도·갱신 시각:** 원문 직접 열기에서는 2026-11-06 17:24로 표시됐다. 네덜란드 현지 CET 기준이라면 한국 시간 11월 7일 01:24이다. 검색 색인에는 같은 날짜 07:32가 표시돼 최초 게시와 갱신 시각을 확정할 수 없다. 밤에 새로 처음 보도됐다고 단정하지 않았다.
-- **사건·적용 시점:** 2027년 승격 전망. 계약 체결일·공식 발표일 미확인.
-- **구분:** 복수 익명 관계자에 근거한 전문 매체 보도 / 팀 공식 확인 보류.
-- **원문:** [WielerFlits — Visma maakt selectie voor 2027 compleet met Elliot Rowe](https://www.wielerflits.nl/nieuws/visma-lease-a-bike-maakt-selectie-voor-2027-compleet-met-elliot-rowe/)
-
-## 참고 — Pinarello 일본 전문점, WUP PASS 휠 시승 서비스 안내
-
-페달리스트 Pinarello 숍 아오야마·요코하마가 WUP PASS 대상 휠을 구매 전에 시험해 볼 수 있는 서비스를 안내했다. 방문 희망일 최소 1주 전 신청하며 한 번에 최대 3개 모델을 준비할 수 있다고 설명한다. 준비 가능 모델·재고·이용 조건은 점포 확인이 필요하다.
-
-- **관련 브랜드:** Pinarello
-- **안내일:** 2026-11-06, 게시 시각·갱신일 미표시. 정확한 야간 게재 여부 미확인.
-- **사건 시점:** 이번 점포 서비스 안내는 11월 6일자. WUP PASS 제도 자체의 개편은 원문상 2026년 9월로, 이번에 제도가 처음 출시된 것은 아니다.
-- **구분:** 전문점 자체 서비스 공지 / 일본 해당 점포 대상. 한국 서비스나 전 세계 브랜드 정책으로 일반화하지 않았다.
-- **원문:** [페달리스트 Pinarello 숍 공지](https://pedalist.tokyo/news/4659/)
+## [참고 — Pinarello 일본 전문점, WUP PASS 휠 시승 서비스 안내](261107_interest-03.html)
 
 ## 브랜드별 확인 및 중복 제외
 

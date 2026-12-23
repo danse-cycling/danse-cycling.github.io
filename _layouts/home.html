@@ -2,7 +2,9 @@
 layout: default
 ---
 <div class="home">
-  <h1 class="page-heading">라이드 & 투어</h1>
+  <header class="section-header">
+    <h1>라이드 &amp; 투어</h1>
+  </header>
 
   <div class="tour-grid">
     {% assign tours = site.pages | where_exp: "p", "p.name == 'index.md'" | where_exp: "p", "p.dir != '/'" | sort: "date" | reverse %}

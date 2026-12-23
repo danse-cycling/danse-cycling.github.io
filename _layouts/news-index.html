@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<section class="news-index" aria-labelledby="news-title">
+  <header class="section-header">
+    <h1 id="news-title">{{ page.title | escape }}</h1>
+  </header>
+
+  <div class="news-controls" hidden>
+    <form class="news-search" role="search" aria-label="뉴스 기사 검색">
+      <label for="news-query">기사 검색</label>
+      <div class="news-search-field">
+        <input id="news-query" name="q" type="search" placeholder="선수, 팀, 대회 또는 날짜" autocomplete="off">
+        <button type="button" id="news-clear" hidden>지우기</button>
+      </div>
+    </form>
+    <div class="news-list-tools">
+      <p id="news-count" role="status" aria-live="polite"></p>
+      <label class="news-sort">정렬
+        <select id="news-sort">
+          <option value="newest">최신순</option>
+          <option value="oldest">오래된순</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  {{ content }}
+  <p id="news-empty" class="news-empty" hidden>검색 결과가 없습니다. 다른 검색어를 입력해 보세요.</p>
+</section>
+<script src="{{ '/assets/js/news-index.js' | relative_url }}" defer></script>

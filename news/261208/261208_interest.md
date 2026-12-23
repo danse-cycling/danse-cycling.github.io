@@ -11,29 +11,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 12월 8일"
 >
 > 날짜만 확인되는 자료는 정확한 시각·시간대를 검증하지 못했으며, 수집 종료 이전 게시 여부에 한계가 있다. 별도 갱신 시각은 확인되지 않으면 추정하지 않았다.
 
-## 주요 소식 — Pinarello–Q36.5 관련 Henrique Bravo 계약 분쟁 보도
+## [주요 소식 — Pinarello–Q36.5 관련 Henrique Bravo 계약 분쟁 보도](261208_interest-01.html)
 
-Cyclingnews는 Henrique Bravo가 Soudal–QuickStep 육성팀에서 조기 이탈해 Pinarello–Q36.5로 옮기려는 과정에서 계약 해지의 효력을 두고 이견이 있다고 보도했다.
-
-선수 에이전트 Andrew McQuaid는 10월에 계약을 해지했으며 새 팀과 조건에 합의했다고 주장한다. 반면 Soudal–QuickStep은 선수가 **2028년 말까지 계약돼 있다는 입장**을 밝혔다. 에이전트는 CAS에 사건이 제기됐다고 말했지만, Soudal–QuickStep은 Cyclingnews에 CAS 절차에 관한 논평을 거절했다.
-
-- **관련 브랜드:** Pinarello / Pinarello–Q36.5 선수 영입 관련 보도.
-- **보도일:** Cyclingnews의 Yahoo 전재 **2026-12-07 11:45 UTC(20:45 KST)**.
-- **사건 발생·예정 시점:** 에이전트가 주장하는 계약 해지는 2026년 10월. 새 팀 합류·등록과 분쟁 결론은 이번 조사에서 확정하지 못했다.
-- **구분:** 당사자들의 상반된 입장을 담은 전문 매체 보도. **Pinarello–Q36.5 이적 완료나 계약 해지 적법성, CAS 판결을 확정한 발표가 아니다.** 새 팀이 Pinarello–Q36.5라는 점도 보도상 정보로 구분한다.
-- **원문:** [Cyclingnews / Yahoo Sports — Henrique Bravo 계약 분쟁](https://sports.yahoo.com/cycling/articles/transfer-saga-brewing-soudal-quickstep-114557982.html)
-- **원 매체 대조:** [Cyclingnews 기자 기사 목록](https://www.cyclingnews.com/author/patrick-fletcher/)에도 12월 7일자로 같은 제목이 표시된다.
-- **확인 한계:** 전재 기사 검색 색인 본문을 확인했다. CAS 사건 원문·결정문은 확인하지 못했다.
-
-## 짧은 소식 — Rapha, Festive 500 공식 영상 게시
-
-Rapha Films에 **‘Festive 500’ 영상이 12월 7일자**로 게시됐다. 연말 라이딩의 노력과 동료애를 다루며 12월 24~31일 500km 도전을 안내한다.
-
-- **관련 브랜드:** Rapha.
-- **게시일:** 2026-12-07, 정확한 게시·갱신 시각 미표시.
-- **행사 예정일:** 2026-12-24~31.
-- **구분:** 공식 콘텐츠 신규 게시. 행사 자체는 12월 3일 안내를 어제 이미 기록했으므로 새로운 행사 발표로 중복 집계하지 않았다.
-- **원문:** [Rapha Films — Festive 500](https://www.rapha.cc/jp/en/films/YRUTfQy0Og4)
+## [짧은 소식 — Rapha, Festive 500 공식 영상 게시](261208_interest-02.html)
 
 ## 확인 보류 — Rapha Impact Report 2026 페이지 날짜 불일치
 

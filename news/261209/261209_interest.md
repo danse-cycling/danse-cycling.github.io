@@ -11,30 +11,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 12월 9일"
 >
 > 시간대가 불명확한 원문 시각은 표시 그대로 기록했다. 별도 갱신일·시각은 미확인인 경우 추정하지 않았다.
 
-## 핵심 소식 — Pinarello–Q36.5, Campagnolo·Partington과 2027년 기술 협력 공식 발표
+## [핵심 소식 — Pinarello–Q36.5, Campagnolo·Partington과 2027년 기술 협력 공식 발표](261209_interest-01.html)
 
-Pinarello Q36.5 Pro Cycling Team이 **2027년부터 Campagnolo와 Partington을 주요 기술 파트너로 맞는다**고 공식 발표했다. 팀은 4시즌 함께한 SRAM·Zipp과의 협력을 상호 합의로 종료한다고 밝혔다. 전문 매체는 다음 시즌 Campagnolo 부품과 Partington 휠을 사용한다고 보도했다.
-
-- **관련 브랜드:** Pinarello / 후원팀 장비 공급·기술 협력.
-- **발표일:** 팀 원문 **2026-12-08 17:09** 표시, 시간대 미확인. Canadian Cycling Magazine도 12월 8일자로 보도했다.
-- **적용 시점:** **2027 시즌부터**. 현재 판매되는 모든 Pinarello 완성차의 구동계 변경을 뜻하지 않는다.
-- **구분:** 팀 공식 확정 발표. 구체적인 그룹셋·휠 모델이나 성능 개선 수치는 이번 원문에서 확인하지 못했으므로 추정하지 않았다.
-- **공식 원문:** [Pina2rello Q36.5 — A New Benchmark in Cycling Innovation](https://www.pinarello-q36-5.com/news/a-new-benchmark-in-cycling-innovation/)
-- **전문 보도:** [Canadian Cycling Magazine — Campagnolo and Pinarello back together](https://cyclingmagazine.ca/sections/news/just-like-old-times-campagnolo-and-pinarello-back-together/)
-- **날짜 한계:** 팀 페이지의 시각에 시간대가 없어 UTC 변환을 확정하지 않았다.
-
-## 누락 보완 — Canyon//SRAM, Anna Shackley 스포츠 디렉터 합류
-
-Canyon//SRAM은 Anna Shackley의 스포츠 디렉터 합류를 발표했다. 공식 저자별 목록은 전직 월드투어 선수로서의 경험과 감독 경험을 팀에 가져온다고 설명한다. 2027 시즌 합류는 전문 보도와 대조했다.
-
-- **관련 브랜드:** Canyon / 후원팀 운영 인력.
-- **공식 발표일:** **2026-12-07 08:30** 표시, 시간대 미확인.
-- **전문 보도일:** Cyclingnews의 Yahoo 전재는 **12월 7일 19:31 UTC(12월 8일 04:31 KST)**로 표시돼 이번 수집 시작 이전이다.
-- **적용 시점:** 2027 시즌.
-- **구분:** 공식 인사 발표의 **이전 기간 누락 보완**이다. 12월 8일 재보도를 새 발표로 집계하지 않았다.
-- **공식 확인:** [Canyon//SRAM — 저자별 발표 목록](https://wmncycling.com/author/wmn_beth/)의 첫 항목.
-- **전문 보도:** [Cyclingnews / Yahoo — Shackley 합류](https://sports.yahoo.com/cycling/articles/anna-shackley-returns-canyon-sram-193144523.html), [ProCyclingUK — 2027 합류](https://procyclinguk.com/anna-shackley-canyon-sram-sports-director-2027/)
-- **확인 한계:** 공식 개별 본문은 도구에서 열리지 않아 공식 목록·전문 보도로 확인했다.
+## [누락 보완 — Canyon//SRAM, Anna Shackley 스포츠 디렉터 합류](261209_interest-02.html)
 
 ## 브랜드별 확인 결과
 

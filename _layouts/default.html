@@ -8,12 +8,21 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if page.stylesheet %}
+  <link rel="stylesheet" href="{{ page.stylesheet | relative_url }}">
+  {% endif %}
   {% seo %}
 </head>
 <body>
   <header class="site-header">
-    <div class="container">
-      <a href="{{ '/' | relative_url }}" class="site-title">🚴 단세 사이클링</a>
+    <div class="container site-header-inner">
+      <a href="{{ '/' | relative_url }}" class="site-title"><span aria-hidden="true">🚴</span> {{ site.title | escape }}</a>
+      {% assign section = page.url | split: '/' | slice: 1 | first %}
+      <nav class="site-nav" aria-label="사이트 메뉴">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% elsif page.layout == 'tour' %} aria-current="location"{% endif %}>라이드 &amp; 투어</a>
+        <a href="{{ '/news/' | relative_url }}"{% if page.url == '/news/' or page.url == '/news/index.html' %} aria-current="page"{% elsif section == 'news' %} aria-current="location"{% endif %}>뉴스</a>
+        <a href="{{ '/cycling-events/' | relative_url }}"{% if page.url == '/cycling-events/' or page.url == '/cycling-events/index.html' %} aria-current="page"{% elsif section == 'cycling-events' %} aria-current="location"{% endif %}>대회 정보</a>
+      </nav>
     </div>
   </header>
 

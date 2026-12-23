@@ -7,34 +7,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 10월 31일"
 
 > 대상 기간은 한국 시간 10월 30일 밤~31일 오전 7시다. 중단됐던 자동 실행을 11월 2일에 이어 정리했으므로, 아래 내용은 해당 기간의 발표·경기를 사후 확인한 기록이다. 원문 게시 시각이 없는 경우 오전 7시 이전 공개 여부를 확정하지 않았다. 이후 경기 결과를 당시 결과와 섞지 않았다.
 
-## 1. SENA — 교체형 배터리를 적용한 차세대 인터콤 공개 예고
+## [1. SENA — 교체형 배터리를 적용한 차세대 인터콤 공개 예고](261031_interest-01.html)
 
-SENA가 EICMA 2026에서 선보일 모터사이클용 인터콤 제품군을 발표했다. 핵심은 배터리를 교체할 수 있는 구조로 전환한다는 점이다. 방전된 배터리를 예비 배터리로 바꾸고, 배터리 수명 저하에 대응할 수 있도록 하겠다는 제조사의 설명이다.
-
-- **60XR:** 엄지로 조작하는 Thumbwheel 인터페이스와 Sound by Bose.
-- **60C:** 4K 카메라를 통합한 통신 장치.
-- **SPIDER X:** Mesh 전용 인터콤과 Thumbwheel 인터페이스.
-- **MOVEX:** 오픈페이스·제트 헬멧을 위한 양측 장착형 장치, SOUND by Harman Kardon 적용.
-
-전시는 11월 5~8일 밀라노 EICMA에서 예정돼 있다. 발표문에는 모델별 판매 가격, 한국 출시일, 배터리 호환 범위가 제시되지 않았다. 자전거용 BiKom 신제품 발표가 아닌 모터사이클 분야의 브랜드 소식이다. 전날 정리한 PHANTOM KV 헬멧과 별개의 발표다.
-
-- **발표일:** 2026-10-30. 미국 텍사스주 Irving 발신, 게시 시각 미확인.
-- **구분:** 공식 전시·제품군 예고. 즉시 판매 개시로 해석하지 않았다.
-- **출처:** [SENA — Next-Generation Motorcycle Intercom Lineup at EICMA 2026](https://www.sena.com/en-us/stories/news/sena-technologies-unveils-next-generation-motorcycle-intercom-lineup-at-eicma-2026/)
-
-## 2. Specialized·Canyon·Pinarello — Gravel Burn 6스테이지 종료 후 선두 유지
-
-10월 30일 열린 Nedbank Gravel Burn 6스테이지에서 Matthew Beers(Toyota Specialized)와 Nele Laing(Canyon DT Swiss ATR)이 남녀 종합 선두를 유지했다. 2위와의 격차는 각각 32초, 56초로 보도됐다. Nickolas Zukowsky(Pinarello Q36.5)는 남자 Toyota Power Climber 저지를 유지했다.
-
-여자부에서는 심판 판정으로 Hayley Preen·Clara Koppenburg·Carolin Schiff가 강등되면서 Nathalie Eklund가 스테이지 우승, Larissa Hartog(Canyon DT Swiss ATR)가 2위로 분류됐다. 종합 순위에는 영향이 없었다고 보도됐다. 남자 스테이지 우승자는 Griffin Easter였다.
-
-이는 6스테이지 종료 시점의 중간 결과로, 최종 우승 결과와 구분했다.
-
-- **경기일:** 2026-10-30, 남아프리카공화국 현지 기준.
-- **게시일 구분:** 주최 측 기사 목록에는 10월 30일자로 표시된다. 상세 내용 교차 확인에 사용한 Bike Network 기사는 10월 31일자이며, 한국 시간 오전 7시 이전 보도인지는 확인하지 못했다.
-- **출처:** [주최 측 공식 6스테이지 리포트](https://gravel-burn.link/stories/ngb26-s6-winners)
-- **발표일 근거:** [주최 측 공식 기사 목록](https://www.gravel-burn.com/stories/?type=founder)
-- **상세 교차 확인:** [Bike Network — Results & Recap: Gravel Burn Stage 6](https://bikenetwork.co.za/results-recap-gravel-burn-stage-6/)
+## [2. Specialized·Canyon·Pinarello — Gravel Burn 6스테이지 종료 후 선두 유지](261031_interest-02.html)
 
 ## 나머지 브랜드 및 제외 항목
 

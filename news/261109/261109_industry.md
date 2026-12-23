@@ -15,25 +15,9 @@ title: "사이클링 업계 뉴스 브리핑 — 2026년 11월 9일"
 
 ## 최근 업계 동향 — 지난밤 신규 발표 아님
 
-### 1. NOBL, AR40·AR50 올로드 휠셋 전개
+### [1. NOBL, AR40·AR50 올로드 휠셋 전개](261109_industry-01.html)
 
-NOBL이 AR40·AR50 휠셋을 선보였다. 림 높이는 각각 40·50mm, 내폭은 25mm이며 후크형 비드를 사용한다. 공식 페이지는 AR40 림 무게를 350g, AR50을 380g으로 제시한다.
-
-완성 휠셋 무게는 구성별로 크게 다르다. Bikerumor가 소개한 Core 구성은 AR40 1,307g·AR50 1,367g이며, 1,124g은 DT180 허브·Berd Polylight 스포크·XDR 프리허브를 사용하는 AR40 맞춤 구성의 제조사 제시 수치다. 모든 AR40 완성품의 무게가 1,124g인 것은 아니다. 당시 미국 가격은 Core 1,599달러, Custom 1,699달러부터로 소개됐다.
-
-- **업계 의미:** 넓은 로드 타이어를 사용하는 고객에게 후크형 림·가벼운 무게·맞춤 조립을 조합하는 전략이다. 제시 무게와 가격은 해당 구성·시장 기준이며 독립 실측이나 국내 판매가가 아니다.
-- **발표·보도일:** Bikerumor 보도 2026-11-06 14:42 ET. 기사 본문은 출시를 ‘전날’로 설명하므로 11월 5일 출시를 가리킨다. 공식 페이지의 최초 게시일은 확인되지 않았다.
-- **출처:** [NOBL 공식 AR Series](https://shop.noblwheels.com/ar-series), [Bikerumor — NOBL AR Series 출시 보도](https://bikerumor.com/nobl-wheels-launches-ar-series-of-all-road-wheels-with-its-lightest-rims-to-date/)
-
-### 2. REEB, 차세대 스틸 SST 프로토타입을 Sedona 행사에서 공개 예고
-
-REEB가 2027년을 위한 차세대 SST 프로토타입을 소개했다. 공식 페이지는 스틸 프레임과 120mm 트래블을 유지하면서 프레임 구조·지오메트리·서스펜션 움직임·하드웨어를 개선한다고 설명한다. 적층 제조 방식의 로커 피벗 하우징과 강화된 바텀브래킷 접합부를 적용하며, 콜로라도 Longmont에서 자체 제작한다.
-
-11월 6일 Bikerumor 보도는 11월 6~8일 Sedona Mountain Bike Festival에서 프로토타입을 공개한다고 전했다. 아직 개발 중이며 최종 가격과 판매 일정은 발표되지 않았다. 공식 페이지도 주문 가능 시점 안내를 위한 신청을 받고 있다.
-
-- **업계 의미:** 소규모 프레임 제조사가 스틸과 적층 제조 부품을 조합해 제품을 개선하고, 체험 행사에서 개발 단계 제품을 알리는 사례다. 행사 소개를 양산 판매 개시로 해석할 수는 없다.
-- **발표·보도일:** 보도자료는 2026-11-05, Bikerumor 보도는 11월 6일. 행사는 11월 6~8일이다. 지난밤 새 발표가 아닌 최근 개발 동향으로 수록했다.
-- **출처:** [REEB 공식 — Next Generation SST is Coming Soon](https://reebcycles.com/pages/sst-coming-soon), [Bikerumor — SST 프로토타입 소개](https://bikerumor.com/first-look-reebs-next-gen-sst-prototype-rolls-into-sedona-mountain-bike-festival/), [The MTB Lab — 11월 5일자 보도자료](https://themtblab.com/2026/11/reeb-cycles-unveils-next-generation-steel-sst-full-suspension-prototype.html)
+### [2. REEB, 차세대 스틸 SST 프로토타입을 Sedona 행사에서 공개 예고](261109_industry-02.html)
 
 ## 확인 메모
 

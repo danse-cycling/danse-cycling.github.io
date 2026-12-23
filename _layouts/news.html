@@ -2,6 +2,20 @@
 layout: default
 ---
 <article class="tour-page">
+  {% if page.briefing_date %}
+  <header class="tour-header">
+    <h1 class="tour-title">{{ page.title | escape }}</h1>
+    <time class="tour-date" datetime="{{ page.briefing_date }}">{{ page.briefing_date | replace: '-', '.' }}</time>
+  </header>
+  {% endif %}
   <div class="tour-content">{{ content }}</div>
-  <div class="tour-back"><a href="{{ '/news/' | relative_url }}">← 사이클링 뉴스 목록</a></div>
+  {% if page.image_sources_url %}
+  <p><a href="{{ page.image_sources_url }}">이미지 출처</a></p>
+  {% endif %}
+  {% if page.url != '/news/' and page.url != '/news/index.html' %}
+  <div class="tour-back">
+    <a href="{{ '/news/' | relative_url }}">← 사이클링 뉴스 목록</a>
+    {% if page.briefing_url %} · <a href="{{ page.briefing_url }}">이 기사와 같은 브리핑</a>{% endif %}
+  </div>
+  {% endif %}
 </article>

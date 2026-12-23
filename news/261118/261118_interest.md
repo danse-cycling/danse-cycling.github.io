@@ -15,32 +15,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 18일"
 - **Cervélo:** Zwift 업데이트 공지에 Baracchi Halo 바이크 추가가 포함됐다. 실물 신제품 출시와 구분한다.
 - 다른 브랜드에서는 대상 기간 신규 주요 발표·후원팀 경기 결과를 이번 검색에서 확인하지 못했다.
 
-## 1. Rapha, Red Bull–BORA–hansgrohe 경기복 파트너로 WorldTour 복귀
+## [1. Rapha, Red Bull–BORA–hansgrohe 경기복 파트너로 WorldTour 복귀](261118_interest-01.html)
 
-Rapha와 팀은 **2027년부터 경기복 파트너십**을 시작한다고 발표했다. Rapha의 설계·엔지니어링 조직과 팀 퍼포먼스 조직이 협력해 경기복을 개발한다. 팀 공식 발표는 **새 컬렉션을 2026년 12월 공개할 예정**이라고 안내한다.
-
-이번 소식은 협업 확정 발표다. 아직 공개되지 않은 디자인·가격·판매일을 추정하지 않았다. 팀의 자전거 공급사인 Specialized에도 관련된 후원팀 장비 소식이지만, 이 발표를 자전거 공급 계약 변경으로 해석하지 않았다.
-
-- **관련 브랜드:** Rapha / Specialized 관련 후원팀 Red Bull–BORA–hansgrohe.
-- **발표·보도일:** Rapha 공식 페이지 **2026-11-17**. 전문 매체 동시 보도는 **11월 17일 10:00 UTC(19:00 KST)**로 확인된다. 공식 페이지의 정확한 게시·갱신 시각은 미확인.
-- **사건 예정일:** **2027 시즌 파트너십 시작**, **2026년 12월 팀 컬렉션 공개 예정**.
-- **구분:** 브랜드·팀 공식 확정 발표 / 향후 경기복 공급 및 개발. 상품 판매 개시 발표가 아니다.
-- **공식 원문:** [Rapha 한국어 발표](https://www.rapha.cc/kr/ko/story/redbull-bora-hansgrohe-partnership), [Red Bull–BORA–hansgrohe 공식 발표](https://www.redbullborahansgrohe.com/en/news/rapha-and-red-bull-bora-hansgrohe-join-forces)
-- **보도 시각 대조:** [BikeRadar 보도 Yahoo 배포본](https://sports.yahoo.com/articles/rapha-rejoins-worldtour-red-bull-100000544.html)
-- **확인 범위:** 공식 발표의 검색 색인 본문·날짜와 전문 매체를 대조했다. Rapha 상세 페이지 직접 열기는 실패했다.
-
-## 2. Cervélo Baracchi, Zwift Halo 바이크로 추가 공지
-
-Zwift의 **게임 업데이트 v1.126** 공식 공지에 Cervélo Baracchi가 새 Halo 바이크로 포함됐다. 공지는 다른 Cervélo 자전거 3대의 업그레이드를 완료한 뒤 **10,000,000 Drops**가 필요하다고 안내한다.
-
-이는 **Zwift 안의 가상 자전거·획득 조건**이다. Cervélo가 동명 실물 신제품을 출시했다거나 실물 가격이 발표됐다는 뜻으로 쓰지 않았다.
-
-- **관련 브랜드:** Cervélo.
-- **발표일:** 공식 포럼 **2026-11-17 17:55** 표시. 검색에서 시간대·별도 갱신 시각을 확정하지 못해 KST 환산은 하지 않았다. 날짜 기준 포함 자료다.
-- **사건 시점:** v1.126 업데이트의 콘텐츠 추가 안내. 계정별 배포 완료 시점은 미확인.
-- **구분:** 플랫폼 공식 업데이트 공지 / 가상 콘텐츠.
-- **원문:** [Zwift 공식 — Game Update v1.126](https://forums.zwift.com/t/game-update-v-1-126-november-2026/672963)
-- **확인 범위:** 공식 공지의 검색 색인 본문에서 이름·획득 조건을 확인했다. 포럼 상세 페이지 직접 열기는 실패했다.
+## [2. Cervélo Baracchi, Zwift Halo 바이크로 추가 공지](261118_interest-02.html)
 
 ## 브랜드별 확인 결과
 

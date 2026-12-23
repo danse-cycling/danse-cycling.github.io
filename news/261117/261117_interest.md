@@ -9,28 +9,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 17일"
 >
 > 날짜만 표시된 11월 16일 자료는 정확한 대상 기간 내 게시 여부가 미확정이다. 게시·갱신일과 계약 적용일을 구분했다.
 
-## 1. Specialized 후원팀 FDJ UNITED, TotalEnergies 타이틀 후원 유치
+## [1. Specialized 후원팀 FDJ UNITED, TotalEnergies 타이틀 후원 유치](261117_interest-01.html)
 
-TotalEnergies는 **2027년 1월 1일부터 5시즌** 여자 사이클링 팀의 공동 타이틀 후원사로 참여한다고 발표했다. 팀은 **TotalEnergies–FDJ UNITED**라는 이름을 사용할 예정이다. 현재 FDJ UNITED–SUEZ의 자전거 공급사인 Specialized와 관련된 후원팀 사업 소식이다. 이번 발표를 Specialized의 새로운 장비 공급 계약으로 해석하지 않았다.
-
-- **관련 브랜드:** Specialized / FDJ UNITED–SUEZ.
-- **발표·보도일:** 공식 회사 사이트와 전문 매체 **2026-11-16**. 정확한 공식 게시·갱신 시각 미확인으로 날짜 기준 포함.
-- **적용 예정일:** **2027-01-01부터 5시즌**. 발표 당일 팀명이 이미 바뀌었다고 쓰지 않았다.
-- **구분:** 기업 공식 발표 및 전문 매체 확인 / 타이틀 후원 확정.
-- **공식 확인:** [TotalEnergies 회사 소식 목록](https://totalenergies.com/topic/company)의 11월 16일자 발표 검색 색인에서 계약 기간·시작일·팀명을 확인했다. 목록 직접 열기에서는 해당 항목이 노출되지 않아 확인 범위를 명시한다.
-- **보도 원문:** [Domestique — TotalEnergies의 여자팀 5년 후원](https://www.domestiquecycling.com/en/news/totalenergies-makes-major-move-into-womens-cycling-with-five-year-fdj-united-deal/)
-- **장비 관계 참고:** [Cyclingnews — 여자 WorldTour 팀 장비 안내](https://www.cyclingnews.com/bikes/pro-bikes/womens-worldtour-bikes-and-tech-2026/). 기존 관계 확인용이며 오늘 신규 계약으로 집계하지 않았다.
-
-## 2. Canyon//SRAM Generation, Kiros·Corvi·Messemer 계약 연장
-
-팀 공식 뉴스 목록은 **Tsige Kahsay Kiros가 2029년까지**, **Valentina Corvi와 Joëlle Messemer가 2027년까지** 계약을 연장했다고 밝혔다. ProCyclingUK에 따르면 Kiros는 기존 2028년 말까지의 계약에 한 시즌을 더했다. 세 선수의 계약 만료 연도가 모두 2029년인 것은 아니다.
-
-- **관련 브랜드:** Canyon / CANYON//SRAM Generation 육성팀.
-- **발표·보도일:** 팀 공식 목록 및 ProCyclingUK **2026-11-16**. 정확한 게시·갱신 시각 미확인으로 엄밀한 24시간 내 게시 여부는 미확정.
-- **적용 시점:** 2027 시즌 이후 선수별 위 계약 기간. 체결일 자체는 별도 확인하지 못했다.
-- **구분:** 팀 공식 확정 발표 / 선수 계약 연장. WorldTeam 승격 발표가 아니다.
-- **공식 원문 목록:** [WMNCYCLING — 11월 16일 선수 3명 계약 연장 발표](https://wmncycling.com/category/news/)
-- **보도 원문:** [ProCyclingUK — 선수별 연장 기간](https://procyclinguk.com/canyon-sram-generation-kiros-corvi-messemer-contract-extensions-2026/)
+## [2. Canyon//SRAM Generation, Kiros·Corvi·Messemer 계약 연장](261117_interest-02.html)
 
 ## 참고 및 중복 제외
 

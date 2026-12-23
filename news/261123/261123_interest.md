@@ -13,32 +13,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 23일"
 
 **Beringen be-MINE Cross에서 Jente Michels가 남자 4위, Fem van Empel이 여자 4위**를 기록했다. 각각 Canyon·ABUS 후원팀과 Specialized TMRW 관련 소식이다. 이번 검색에서 새로운 주요 제품·사업·후원계약 발표는 확인하지 못했다.
 
-## 1. Canyon·ABUS 후원팀 Michels, Beringen 남자 4위
+## [1. Canyon·ABUS 후원팀 Michels, Beringen 남자 4위](261123_interest-01.html)
 
-11월 22일 벨기에 Beringen에서 열린 X²O Badkamers Trofee be-MINE Cross 남자 엘리트 경기에서 **Jente Michels(Alpecin–Premier Tech)가 4위(+3초)**를 기록했다. 우승은 Thibau Nys, 2위 Witse Meeussen, 3위 Michael Vanthourenhout였다.
-
-Michels의 후원팀 관계를 통해 Canyon·ABUS 관련 결과로 기록한다. 우승자 Nys의 CX 팀은 Baloise 계열이므로 Canyon·ABUS 팀 우승으로 집계하지 않았다.
-
-- **관련 브랜드:** Canyon·ABUS / Alpecin–Premier Tech.
-- **보도일:** 전문 매체 **2026-11-22**. 인용 결과의 정확한 게시·갱신 시각 미확인으로 날짜 기준 포함.
-- **사건 발생일:** **2026-11-22**, 벨기에 Beringen.
-- **구분:** 완료된 경기 결과.
-- **원문:** [ProCyclingUK — Beringen 남자 결과](https://procyclinguk.com/thibau-nys-wins-x2o-trophy-beringen-2026-men-result/)
-- **교차 확인:** [TOUR — 11월 22일 남자 경기 보도](https://www.tour-magazin.de/en/professional-cycling/latest-news/x2o-beringen-men-thibau-nys-wins-after-a-moment-of-panic/), [Veldritkrant — 당일 결과·프로그램](https://www.veldritkrant.be/kalender/cyclocross-op-be-mine-in-beringen)
-- **팀 관계 참고:** [Canyon 후원팀 목록](https://www.canyon.com/en-us/athletes-teams/), [ABUS 후원팀 소개](https://www.abus.com/de/Ueber-ABUS/Sponsoring-Engagement/Road-Gravel). 기존 후원 관계이며 신규 계약 발표가 아니다.
-
-## 2. Specialized TMRW Van Empel, 여자 4위
-
-같은 대회 여자 엘리트 경기에서 **Fem van Empel이 4위(+1분 48초)**를 기록했다. Sara Casasola가 52분 19초로 우승했고, Lucinda Brand가 2위(+24초), Aniek van Alphen이 3위(+1분 42초)였다.
-
-Van Empel의 Specialized TMRW 소속에 따른 결과다. Brand는 로드 시즌의 Canyon 관련 이력과 CX 팀 소속을 구분해야 하므로 이번 2위를 Canyon CX 팀 결과로 옮기지 않았다.
-
-- **관련 브랜드:** Specialized / Specialized TMRW.
-- **보도일:** **2026-11-22**, ProCyclingUK. 정확한 게시·갱신 시각 미확인으로 날짜 기준 포함.
-- **사건 발생일:** **2026-11-22**, Beringen be-MINE Cross.
-- **구분:** 완료된 경기 결과.
-- **원문:** [ProCyclingUK — Beringen 여자 결과표](https://procyclinguk.com/sara-casasola-wins-x2o-trophy-beringen-2026-women-result/)
-- **소속 확인용 기존 발표:** [Cyclingnews — Specialized TMRW 구성 발표, 10월 23일](https://www.cyclingnews.com/pro-cycling/womens-cycling/fem-van-empel-leads-specialized-tmrw-cyclo-cross-team-set-to-open-new-pathways-for-the-next-generation-of-road-talent/). 소속 확인용이며 오늘 새 팀 출범으로 집계하지 않았다.
+## [2. Specialized TMRW Van Empel, 여자 4위](261123_interest-02.html)
 
 ## 브랜드별 확인 결과
 

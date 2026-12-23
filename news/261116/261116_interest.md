@@ -13,31 +13,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 16일"
 
 **Canyon·ABUS 관련 후원팀의 Niels Vandeputte가 Hamme-Zogge에서 2위, Jente Michels가 6위**를 기록했다. 그 외 브랜드는 이번 검색 범위에서 신규 주요 제품·사업·후원 발표를 확인하지 못했다.
 
-## 1. Hamme-Zogge Bollekescross — Vandeputte 2위, Michels 6위
+## [1. Hamme-Zogge Bollekescross — Vandeputte 2위, Michels 6위](261116_interest-01.html)
 
-11월 15일 벨기에 Hamme-Zogge에서 열린 X²O Badkamers Trofee 남자 엘리트 경기에서 **Niels Vandeputte가 Thibau Nys에 이어 2위**를 기록했다. Michael Vanthourenhout가 3위, Joran Wyseure가 4위였으며, **Jente Michels는 6위**였다.
-
-Vandeputte와 Michels의 Alpecin–Premier Tech 계열 팀을 통한 Canyon·ABUS 관련 결과다. 우승자 Nys와 여자 우승자 Lucinda Brand의 CX 팀은 Baloise 계열이므로 이들의 승리를 Canyon·ABUS 후원팀 우승으로 기록하지 않았다.
-
-- **관련 브랜드:** Canyon·ABUS / Alpecin–Premier Tech 계열 후원팀.
-- **보도일:** 전문 매체·결과 페이지 **2026-11-15**. SpazioCiclismo는 **16:08**을 표시하지만 시간대와 별도 갱신 시각은 확인하지 못했다. 날짜 기준 포함 자료다.
-- **사건 발생일:** **2026-11-15**, 벨기에 Hamme-Zogge, Bollekescross.
-- **구분:** 완료된 경기 결과. 출전 예고·전망과 구분했다.
-- **원문:** [SpazioCiclismo — Nys 우승 및 경기 결과](https://cyclingpro.net/spaziociclismo/altro/ciclocross/x2o-trofee-thibau-nys-trionfa-a-hamme-in-una-gara-tiratissima-battuti-vandeputte-e-vanthourenhout/)
-- **순위 교차 확인:** [Veldritkrant — 11월 15일 결과](https://www.veldritkrant.be/kalender/bollekescross-in-hamme-zogge), [Velo-Club — 남녀 경기 결과](https://www.velo-club.net/resultats/bollekescross-2026-resultats-nys-brand/)
-- **확인 범위:** Veldritkrant의 당일 결과표와 전문 매체 검색 본문을 대조했다. 공식 계측 원본을 직접 확인하지 못해 세부 시간차를 추가로 추정하지 않았다.
-- **후원 관계 참고:** [Canyon 공식 팀 목록](https://www.canyon.com/en-us/athletes-teams/), [ABUS 공식 후원 소개](https://www.abus.com/de/Ueber-ABUS/Sponsoring-Engagement/Road-Gravel). 관계 확인용 자료이며 신규 계약 발표가 아니다.
-
-## 기간 외 주말 참고 — Vandeputte, Merksplas 시즌 첫 승
-
-11월 14일 Merksplas Aardbeiencross에서 Vandeputte가 Joran Wyseure를 스프린트로 제치고 시즌 첫 CX 우승을 거뒀다. 이번 대상 기간 이전 결과이므로 오늘 신규 뉴스와 분리한다.
-
-- **관련 브랜드:** Canyon·ABUS / Alpecin–Premier Tech.
-- **보도일:** Cyclingnews **2026-11-14 15:36:43 UTC → 11월 15일 00:36:43 KST**. 대상 기간 시작인 11월 15일 07:00보다 이르다.
-- **사건 발생일:** **2026-11-14**, 벨기에 Merksplas.
-- **구분:** 완료된 경기 결과 / 기간 외 보완.
-- **원문:** [Cyclingnews — Vandeputte 시즌 첫 승](https://www.cyclingnews.com/pro-cycling/racing/superprestige-merksplas-niels-vandeputte-outsprints-joran-wyseure-to-take-first-win-of-season/)
-- **공식 결과표:** [Superprestige — 2026년 11월 14일 남자 엘리트 결과](https://www.superprestigecyclocross.be/nl/files/e9c27316-e043-11f1-bd5d-0050569301fd/1794671771). 공식 표에는 Vandeputte의 우승 기록이 1시간 01분 24초로 표시된다.
+## [기간 외 주말 참고 — Vandeputte, Merksplas 시즌 첫 승](261116_interest-02.html)
 
 ## 브랜드별 확인 결과
 

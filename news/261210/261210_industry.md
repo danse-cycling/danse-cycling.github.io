@@ -10,15 +10,7 @@ title: "사이클링 업계 브리핑 — 2026년 12월 10일"
 - 직전 성공 상태 파일에서 이어 수집했다. 실행 시각이 늦어진 만큼 약 24시간 15분을 확인했다.
 - 정확한 게시 시각과 본문을 대조한 새 기술 보도 **1건**을 선정했다. 공식 제품 출시 발표와 미발표 제품 목격 보도를 구분했다. 일반 경기 결과는 제외했다.
 
-## 1. Factor 미발표 로드 자전거, Bahrain Victorious 훈련 캠프에서 포착
-
-**핵심 요약:** Cyclingnews는 스페인 Bahrain Victorious 훈련 캠프에서 기존 판매 모델과 다른 Factor 로드 자전거가 포착됐다고 보도했다. 공개 영상과 사진에서 넓은 포크 간격, 깊은 헤드튜브와 가는 시트스테이가 관찰된다. 매체는 차기 OSTRO VAM일 가능성을 제시했지만 **모델명은 미확정**이라고 명시했다. 가격·출시일·중량·확정 사양과 UCI 승인 여부는 이번 목격 보도로 확인되지 않는다.
-
-**업계 의미 — 해석:** Factor가 레이스 현장에서 차기 로드 플랫폼을 개발·검증 중일 가능성을 보여주는 기술 동향이다. 넓은 전방 구조와 가벼워 보이는 후방 구조를 조합하려는 방향으로 읽을 수 있으나, 실제 공력·중량 우위는 측정 자료 없이 단정할 수 없다. **정식 신제품 출시나 판매 개시 소식으로 취급하지 않는다.**
-
-**보도·사건 시점:** Cyclingnews의 Yahoo 배포본 게시 시각 **2026-12-09 15:03 UTC → 12월 10일 00:03 한국 시간**. 영상 공개일은 12월 9일이며 실제 촬영 시각은 확인되지 않았다.
-
-**원문:** [Cyclingnews — 목격 사진·모델명 미확정 설명](https://www.cyclingnews.com/bikes/road/new-factor-road-bike-accidentally-leaks-at-bahrain-victorious-winter-training-camp/) · [Yahoo — 동일 기사의 게시 시각](https://sports.yahoo.com/cycling/articles/factor-road-bike-accidentally-leaks-150349902.html)
+## [1. Factor 미발표 로드 자전거, Bahrain Victorious 훈련 캠프에서 포착](261210_industry-01.html)
 
 ---
 

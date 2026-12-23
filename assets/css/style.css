@@ -16,11 +16,16 @@
   --gray-400: #aaaaaa;
   --gray-600: #666666;
   --accent:   #e63946;
+  --accent-ink: #a52c38;
+  --accent-soft: #fcf1f2;
   --font:     'Noto Sans KR', -apple-system, BlinkMacSystemFont,
               'Segoe UI', Roboto, sans-serif;
   --radius:   8px;
   --max-w:    960px;
+  --header-clearance: 84px;
 }
+
+html { scroll-padding-top: var(--header-clearance); }
 
 body {
   font-family: var(--font);
@@ -45,23 +50,66 @@ img { display: block; max-width: 100%; }
 /* ── Header ─────────────────────────────────────────────────── */
 .site-header {
   background: var(--black);
-  padding: 14px 0;
   position: sticky;
   top: 0;
   z-index: 100;
   border-bottom: 2px solid var(--accent);
 }
 
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+}
+
 .site-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   text-decoration: none;
   color: var(--white);
   font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: -0.3px;
-  transition: color 0.15s;
+  white-space: nowrap;
 }
 
-.site-title:hover { color: var(--accent); }
+.site-nav {
+  display: flex;
+  gap: 4px;
+}
+
+.site-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 6px;
+  color: #ddd;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current] {
+  color: var(--white);
+  background: #2b2b2b;
+}
+
+.site-nav a[aria-current] {
+  box-shadow: inset 0 -2px var(--accent);
+  font-weight: 700;
+}
+
+.site-header a:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
 
 /* ── Main ───────────────────────────────────────────────────── */
 .main-content {
@@ -70,11 +118,18 @@ img { display: block; max-width: 100%; }
 }
 
 /* ── Home — Tour Grid ───────────────────────────────────────── */
-.page-heading {
-  font-size: 1.4rem;
-  font-weight: 700;
+.section-header {
   margin-bottom: 24px;
-  color: var(--black);
+  padding: clamp(22px, 4vw, 38px);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: linear-gradient(115deg, var(--accent-soft), #faf9f8);
+}
+
+.section-header h1 {
+  font-size: clamp(1.75rem, 4vw, 2.65rem);
+  line-height: 1.25;
+  letter-spacing: -0.05em;
 }
 
 .tour-grid {
@@ -231,6 +286,133 @@ img { display: block; max-width: 100%; }
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 
+/* ── News Index ────────────────────────────────────────────── */
+.news-search label {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.news-search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 4px 8px 4px 14px;
+  border: 1px solid #aaa;
+  border-radius: var(--radius);
+}
+
+.news-search-field:focus-within {
+  border-color: var(--accent-ink);
+  outline: 2px solid var(--accent-ink);
+  outline-offset: 2px;
+}
+
+.news-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 0;
+  border: 0;
+  outline: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+}
+
+.news-search input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.news-search button,
+.news-sort select {
+  min-height: 38px;
+  padding: 4px 10px;
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--black);
+  font: inherit;
+  cursor: pointer;
+}
+
+.news-list-tools {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 10px;
+  color: var(--gray-600);
+  font-size: 0.875rem;
+}
+
+.news-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.news-list {
+  list-style: none;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+}
+
+.news-list li:not([hidden]) ~ li:not([hidden]) {
+  border-top: 1px solid var(--gray-200);
+}
+
+.news-list a {
+  display: grid;
+  grid-template-columns: 6.4rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 15px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.news-list a:hover,
+.news-list li:target a {
+  background: var(--accent-soft);
+}
+
+.news-index :is(a, button, select):focus-visible {
+  outline: 2px solid var(--accent-ink);
+  outline-offset: -2px;
+}
+
+.news-list time,
+.news-arrow {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+}
+
+.news-list time {
+  font-variant-numeric: tabular-nums;
+}
+
+.news-headline {
+  font-weight: 700;
+  line-height: 1.55;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.news-list a:hover .news-arrow,
+.news-list li:target .news-arrow {
+  color: var(--accent-ink);
+}
+
+.news-empty {
+  padding: 32px 16px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  color: var(--gray-600);
+  text-align: center;
+}
+
 /* ── Back Button ────────────────────────────────────────────── */
 .tour-back {
   margin-top: 52px;
@@ -268,5 +450,44 @@ img { display: block; max-width: 100%; }
 
   .main-content {
     padding: 28px 0 48px;
+  }
+
+  .news-list a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 3px 12px;
+    padding: 13px 14px;
+  }
+
+  .news-list time {
+    grid-column: 1;
+  }
+
+  .news-headline {
+    grid-area: 2 / 1;
+  }
+
+  .news-arrow {
+    grid-area: 2 / 2;
+  }
+}
+
+@media (max-width: 560px) {
+  :root { --header-clearance: 116px; }
+
+  .site-header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding-top: 9px;
+    padding-bottom: 6px;
+  }
+
+  .site-title {
+    align-self: flex-start;
+  }
+
+  .site-nav a {
+    flex: 1;
+    padding-inline: 6px;
   }
 }

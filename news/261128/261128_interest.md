@@ -13,48 +13,11 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 28일"
 
 ## 핵심 소식
 
-### 1. Cervélo 후원팀 운영사, Visma를 Founding Partner로 전환
+### [1. Cervélo 후원팀 운영사, Visma를 Founding Partner로 전환](261128_interest-01.html)
 
-Visma가 현재 Team Visma | Lease a Bike라는 이름으로 운영되는 팀들의 운영사 Yellow B.와 협력을 이어가되 **팀명에 들어가는 타이틀 후원사 역할에서는 물러난다.** Jumbo에 이어 두 번째 Founding Partner가 되며 공식 기술 파트너 역할은 유지한다. 다음 시즌에는 Visma 산하 유럽 소프트웨어 브랜드들의 로고가 유니폼에 들어갈 예정이다.
+### [2. 여자팀은 2027년 Rabobank | Lease a Bike로 출전](261128_interest-02.html)
 
-- **관련 브랜드:** Cervélo / 후원팀 운영·후원 구조 소식.
-- **발표·보도일:** 팀 공식 페이지 2026-11-26 13:59 표시(시간대 미확인). Cycling Weekly의 Yahoo 전재는 11월 26일 15:47 UTC, 즉 11월 27일 00:47 KST.
-- **적용 시점:** 다음 시즌인 2027년의 후원 구조.
-- **구분:** 공식 확정 발표. 새로운 남자팀 이름이나 Cervélo 자전거 공급 계약 변경은 이 발표에서 확인되지 않았다.
-- **원문:** [팀 공식 발표 — Visma extends partnership with Yellow B. as a Founding Partner](https://www.teamvismaleaseabike.com/news/news/visma-extends-partnership-with-team-visma-lease-a-bike-as-a-founding-partner/)
-- **시각 대조:** [Cycling Weekly / Yahoo Sports](https://sports.yahoo.com/cycling/articles/visma-no-longer-title-sponsor-154738445.html)
-
-### 2. 여자팀은 2027년 Rabobank | Lease a Bike로 출전
-
-Rabobank가 여자팀의 첫 번째 타이틀 파트너가 된다. 2025년 시작한 협력을 확대하며, 2027 시즌 팀명은 **Rabobank | Lease a Bike Women’s Pro Cycling Team**이다. Rabobank는 남자팀·육성팀에서는 기존 유니폼 로고 위치를 유지하는 Premium Partner로 남는다.
-
-- **관련 브랜드:** Cervélo / 여자 후원팀 사업·후원 소식.
-- **발표·보도일:** 팀 공식 페이지 2026-11-27 12:59 표시(시간대 미확인). Cycling Weekly의 Yahoo 전재는 11월 27일 12:07 UTC, 즉 21:07 KST.
-- **적용 시점:** 2027 시즌. 현재 시즌 결과에 새 팀명을 소급 적용하지 않았다.
-- **구분:** 공식 확정 발표. 남자팀 새 타이틀 후원사 발표로 확대 해석하지 않았다.
-- **원문:** [팀 공식 발표 — Rabobank becomes new title partner](https://www.teamvismaleaseabike.com/news/news/rabobank-becomes-new-title-partner-of-team-visma-lease-a-bike-women/)
-- **시각 대조:** [Cycling Weekly / Yahoo Sports](https://sports.yahoo.com/cycling/articles/rabobank-become-title-sponsor-visma-120728521.html)
-
-### 3. 오스트라바 CX 월드컵: Canyon 선수 2위·4위, Specialized의 Van Empel 10위
-
-눈 덮인 체코 오스트라바에서 열린 시즌 첫 사이클로크로스 월드컵의 관심 브랜드 관련 주요 결과다.
-
-| 구분 | 선수 / 보도상 소속 | 순위 | 우승자 대비 |
-| --- | --- | --- | --- |
-| 남자 엘리트 | Tibor Del Grosso / Alpecin–Premier Tech (Canyon) | 2위 | +2초 |
-| 남자 엘리트 | Jente Michels / Alpecin–Premier Tech 육성팀 (Canyon) | 5위 | +6초 |
-| 여자 엘리트 | Zoe Bäckstedt / Canyon//SRAM | 4위 | +43초 |
-| 여자 엘리트 | Fem van Empel / Specialized TMRW | 10위 | +1분 35초 |
-
-여자 우승자는 Marie Schreiber(SD Worx–Protime, 51분 25초), 남자 우승자는 Thibau Nys(57분 40초)였다. Shirin van Anrooij는 여자 13위(+1분 56초)였으나 결과표에 팀명이 없고 중립 유니폼으로 출전했으므로 Canyon//SRAM 명의의 성적으로 합산하지 않았다.
-
-- **관련 브랜드:** Canyon, Specialized.
-- **경기 발생일:** 2026-11-27 체코 현지일(한국에서는 11월 28일 새벽에 해당하는 야간 경기).
-- **보도일:** Cyclingnews와 MTBS 모두 2026-11-27 표시. 정확한 게시·갱신 시각은 미확인이다.
-- **구분:** 경기 결과 보도. 이번 기사에서 장비 후원 관계가 새로 변경됐다는 뜻은 아니다.
-- **원문:** [Cyclingnews — 여자 경기 및 전체 결과](https://www.cyclingnews.com/pro-cycling/womens-cycling/world-cup-ostrava-marie-schreiber-cruises-to-first-round-elite-womens-victory-on-snow-packed-course-in-czech-republic/)
-- **교차 확인:** [MTBS — 남녀 엘리트 결과](https://mtbs.cz/clanek/76031/kategorie/bleskovky-zavody), [Wielerflits — 여자 결과](https://www.wielerflits.nl/wielerkalender/uci-cyclo-cross-world-cup-ostrava-we-2026/resultaat/)
-- **대회 일정 대조:** [UCI 공식 월드컵 일정](https://assets.ctfassets.net/761l7gh5x5an/6RPKCNSSFTxx8PQcWPqKei/b918c644280083ef53889e795861695d/2026-2027_UCI_Cyclo-cross_World_Cup-publication.pdf)
+### [3. 오스트라바 CX 월드컵: Canyon 선수 2위·4위, Specialized의 Van Empel 10위](261128_interest-03.html)
 
 ## 브랜드별 확인 결과
 

@@ -13,17 +13,7 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 14일 정기 실행분"
 
 **Pinarello 후원팀 운영진의 WorldTour 진입 의향 인터뷰 1건을 기록한다.** 승격이나 신규 계약의 확정 발표는 아니다. 대상 기간의 신규 주요 신제품·사업 계약·주요 후원팀 경기 결과는 이번 검색에서 확인하지 못했다.
 
-## Pinarello-Q36.5, 기회가 생기면 WorldTour 조기 진입 검토 의향
-
-Doug Ryder 팀 대표는 Domestique Hotseat 인터뷰에서 WorldTour 진입 기회가 주어진다면 적극 검토하겠다는 뜻을 밝혔다. 팀의 안정적인 운영·선수 영입·후원 노출 측면에서 WorldTour 지위의 이점을 설명했다.
-
-다만 기사에 따르면 팀은 **2027 WorldTour 지위를 신청하지 않았다**. 따라서 다른 팀의 자리가 비더라도 자동 승계하는 상황이 아니며 UCI 판단이 필요하다. 이 발언을 2027 승격 확정이나 라이선스 취득 발표로 쓰지 않았다.
-
-- **관련 브랜드:** Pinarello / Pinarello-Q36.5 Pro Cycling Team.
-- **발표·보도일:** Domestique 기사 **2026-11-13 10:30 AM** 표시. 시간대 및 별도 갱신 시각 미확인으로 KST 환산과 엄밀한 대상 기간 포함 여부는 확정하지 않았다.
-- **사건 시점:** 향후 기회에 대한 경영진의 조건부 의향. 실제 승격 발생일은 없다. 인터뷰 녹화·최초 공개 시각은 별도 확인하지 못했다.
-- **구분:** 전문 매체 직접 인터뷰 / 조건부 계획. 확정 계약·승격 소식이 아니다.
-- **원문:** [Domestique — Doug Ryder의 WorldTour 진입 구상](https://www.domestiquecycling.com/en/news/doug-ryder-ready-to-take-pinarello-q36-5-into-the-worldtour-if-early-opportunity-arises-no-questions-asked/)
+## [Pinarello-Q36.5, 기회가 생기면 WorldTour 조기 진입 검토 의향](261114_interest-01.html)
 
 ## 브랜드별 확인 결과
 

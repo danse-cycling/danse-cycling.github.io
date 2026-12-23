@@ -16,32 +16,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 24일"
 - **Canyon//SRAM:** Rosa Klöser의 계약을 2028년까지 연장했다.
 - 나머지 브랜드는 이번 범위의 신규 주요 제품·사업·후원 발표를 확인하지 못했다. 새 주요 후원팀 경기 결과도 확인하지 못했다.
 
-## 1. Canyon, 미국 독립 자전거점 파트너 모집 프로그램 발표
+## [1. Canyon, 미국 독립 자전거점 파트너 모집 프로그램 발표](261124_interest-01.html)
 
-Canyon은 **Independent Bike Dealer Recruitment Program**을 발표하고 미국 독립 매장의 공식 서비스 네트워크 참여 신청을 받는다고 안내했다. 배포자료는 **2028년 말까지 200곳 이상 신규 파트너 추가**를 목표로 제시한다. 이미 그 수의 매장을 확보했다는 뜻은 아니다.
-
-참여점에는 부품 물류·전담 지원·서비스 보상 체계를 제공하며 시승, 정비, 보증 지원, Collect and Ride 인도 서비스를 안내한다. 기존 브랜드와 거래하는 독립 매장도 참여 대상으로 설명한다.
-
-- **관련 브랜드:** Canyon.
-- **발표·보도일:** 배포자료 **2026-11-23**, 미국 Carlsbad 발신. 정확한 게시·갱신 시각 미표시로 날짜 기준 포함.
-- **사건 시점:** 발표일 신청 개시 안내. 네트워크 확대 목표는 **2028년 4분기/연말**.
-- **구분:** 기업 명의 배포자료 / 미국 서비스·유통 지원망 확대 계획. 신제품 출시·목표 달성 결과가 아니다.
-- **원문:** [Endurance Sportswire — Canyon 미국 IBD 모집 프로그램](https://www.endurancesportswire.com/canyon-launches-u-s-independent-dealer-recruitment-program/)
-- **공식 신청 안내 링크:** [Canyon dealers](https://www.canyon.com/dealers). 배포자료가 연결한 신청 주소이며 구체적인 신청 조건·승인 여부는 별도 검증하지 않았다.
-- **확인 한계:** 배포자료 목표 수치에 대괄호 표기 “[200+]”가 남아 있어 보도자료에 제시된 목표 수준으로만 기록했다. 한국 서비스망 확대 발표로 해석하지 않았다.
-
-## 2. Canyon//SRAM, Rosa Klöser와 2028년까지 계약 연장
-
-팀은 **Rosa Klöser가 2028년까지 Canyon//SRAM에 남는다**고 공식 발표했다. 이전 합류 발표의 계약 기간은 2026년 말까지였으며, 이번 발표는 그 이후의 계약 연장이다. 최근 기록한 Generation 육성팀 선수 3명의 계약 연장과는 별개다.
-
-- **관련 브랜드:** Canyon / Canyon//SRAM.
-- **발표·보도일:** 팀 공식 발표 **2026-11-23**. 정확한 게시·갱신 시각 미확인으로 날짜 기준 포함.
-- **적용 기간:** **2028년까지**. 계약 서명일 자체는 별도 확인하지 못했다.
-- **구분:** 팀 공식 확정 발표 / 선수 계약 연장.
-- **공식 원문:** [WMNCYCLING — Rosa Klöser 계약 연장](https://wmncycling.com/rosa-kloser-commits-to-canyon-sram-until-2028/)
-- **교차 확인:** [ProCyclingUK — 11월 23일 계약 연장 보도](https://procyclinguk.com/rosa-kloser-extends-canyon-sram-contract-through-2028-as-road-ambitions-grow/)
-- **기간 대조:** [팀의 과거 합류 발표 — 2026년 말까지 계약](https://wmncycling.com/rosa-kloser-joins-the-road/)
-- **확인 범위:** 공식 발표의 검색 색인 제목·날짜와 전문 매체 본문 소개를 확인했다. 확인되지 않은 구체적 레이스 일정이나 역할은 추가하지 않았다.
+## [2. Canyon//SRAM, Rosa Klöser와 2028년까지 계약 연장](261124_interest-02.html)
 
 ## 브랜드별 확인 결과
 

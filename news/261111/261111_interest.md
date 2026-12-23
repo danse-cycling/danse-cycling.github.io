@@ -15,31 +15,9 @@ title: "주요 관심 브랜드 뉴스 — 2026년 11월 11일"
 - **Specialized 후원팀:** Red Bull–BORA–hansgrohe의 Jai Hindley와 Laurence Pithie가 2027 Tour Down Under에 출전할 예정이다.
 - 그 외 7개 브랜드는 대상 기간에 새로 발표됐다고 확인할 수 있는 주요 소식을 찾지 못했다. 신규 주요 후원팀 경기 결과도 이번 검색에서는 확인하지 못했다.
 
-## 1. Canyon, Rouleur Live 전시 및 선수 출연 계획 발표
+## [1. Canyon, Rouleur Live 전시 및 선수 출연 계획 발표](261111_interest-01.html)
 
-Canyon은 런던 Truman Brewery에서 열리는 Rouleur Live에 참가한다고 발표했다. **Predict 로드 콘셉트**, **Grail CFR 그래블 레이스 바이크**, 역대 후원 선수들의 자전거를 전시하며 Mathieu van der Poel 등 선수들의 현장 출연을 예고했다. Kasia Niewiadoma-Phinney와 Taylor Phinney의 무대 출연도 포함된다.
-
-이번에 새로 확인된 내용은 행사 참가·전시 계획이다. Predict의 양산 판매 개시나 Grail CFR의 최초 출시 발표로 집계하지 않았다.
-
-- **관련 브랜드:** Canyon
-- **발표일:** 2026-11-10 **16:13 CET → 2026-11-11 00:13 KST**. 공식 뉴스룸 표시 시각 기준으로 대상 기간에 해당한다. 별도 갱신 시각은 확인하지 못했다.
-- **사건 예정일:** 2026-11-12~14, 영국 런던 Rouleur Live.
-- **구분:** 브랜드 공식 확정 발표 / 전시·홍보 행사 예고. 개최 결과가 아니다.
-- **원문:** [Canyon 공식 뉴스룸 — Rouleur Show 참가 발표](https://media-centre.canyon.com/en-INT/273533-canyon-brings-star-power-revolutionary-bikes-and-mathieu-van-der-poel-to-the-2026-rouleur-show-in-london/)
-- **확인 범위:** 공식 발표의 검색 색인 본문과 게시 시각을 확인했다. 상세 페이지 직접 열기는 실패해 현장 운영 세부사항은 추가로 추정하지 않았다.
-
-## 2. Specialized 후원팀 Hindley·Pithie, 2027 Tour Down Under 출전 예고
-
-대회 측은 **Jai Hindley가 Red Bull–BORA–hansgrohe 소속으로 2027 Tour Down Under에 출전**한다고 발표했다. 2023년 이후 대회 복귀이며, 팀 동료 **Laurence Pithie**의 출전도 함께 확인됐다. 팀의 전체 출전 명단은 아직 확정 발표되지 않았다.
-
-Specialized와 해당 팀의 관계에 따른 후원팀 일정 소식이다. 이번 발표를 새로운 자전거 공급 계약이나 경기 결과로 해석하지 않았다.
-
-- **관련 브랜드:** Specialized / 후원팀 Red Bull–BORA–hansgrohe
-- **발표·보도일:** 대회 명의 배포자료 및 Cyclingnews **2026-11-10**. Scoop 배포 화면은 12:41 pm을 표시하지만 해당 자료에서 시간대를 직접 확정하지 못해 KST로 환산하지 않았다. Cyclingnews의 정확한 게시·갱신 시각도 확인하지 못했다. **날짜 기준으로 포함한 소식이며 엄밀한 24시간 내 게재 여부는 미확정**이다.
-- **사건 예정일:** 남자 대회 **2027-01-19~24**, 호주 남호주주.
-- **구분:** 대회 측 출전 발표 / 전문 매체 확인. 향후 일정이며 경기 결과가 아니다. 다른 선수의 출전 추측은 포함하지 않았다.
-- **원문:** [대회 명의 보도자료 — Scoop 배포본](https://www.scoop.co.nz/stories/CU2611/S00069/ai-hindley-to-race-santos-tour-down-under.htm), [Cyclingnews — Hindley 출전 발표](https://www.cyclingnews.com/pro-cycling/teams-riders/tour-down-under-announces-former-giro-winner-jai-hindley-as-first-headline-starter-for-2027/)
-- **후원 관계 확인:** [Red Bull–BORA–hansgrohe 공식 — Specialized와 2026 시즌 운영](https://www.redbullborahansgrohe.com/en/news/flying-look-red-bull-bora-hansgrohe-takes-off-with-a-style-update). 이 자료는 관계 확인용이며 오늘의 신규 발표로 집계하지 않았다.
+## [2. Specialized 후원팀 Hindley·Pithie, 2027 Tour Down Under 출전 예고](261111_interest-02.html)
 
 ## 중복·기간 외 보도와 불확실한 내용
 
