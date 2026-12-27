@@ -8,7 +8,7 @@ stylesheet: /assets/css/cycling-events.css
 
 # 2027 스캇 백두대간챌린지
 
-**공식 확인** · 접수 마감 · 자료 확인일 2026-12-23
+**공식 확인** · 접수 마감 · 자료 확인일 2026-12-28
 
 [개최일을 캘린더에 저장](/cycling-events/calendar/scott.ics)
 

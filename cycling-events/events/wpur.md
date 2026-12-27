@@ -8,7 +8,7 @@ stylesheet: /assets/css/cycling-events.css
 
 # 2027 백두대간 울트라로드 WPUR
 
-**공식 확인** · 접수 예정 · 자료 확인일 2026-12-23
+**공식 확인** · 접수 예정 · 자료 확인일 2026-12-28
 
 [개최일을 캘린더에 저장](/cycling-events/calendar/wpur.ics)
 

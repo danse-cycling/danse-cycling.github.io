@@ -8,7 +8,7 @@ stylesheet: /assets/css/cycling-events.css
 
 # Korea Epic Ride 2027
 
-**공식 확인** · 접수 예정 · 자료 확인일 2026-12-23
+**공식 확인** · 접수 예정 · 자료 확인일 2026-12-28
 
 [개최일을 캘린더에 저장](/cycling-events/calendar/epic.ics)
 
